@@ -1,0 +1,18 @@
+[package]
+name = "canvas-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "voxprint-canvas"
+path = "src/main.rs"
+
+[dependencies]
+canvas-core = { path = "../canvas-core" }
+canvas-models = { path = "../canvas-models" }
+canvas-pipeline = { path = "../canvas-pipeline" }
+canvas-minors = { path = "../canvas-minors" }
+canvas-enlarge = { path = "../canvas-enlarge" }
+canvas-io = { path = "../canvas-io" }

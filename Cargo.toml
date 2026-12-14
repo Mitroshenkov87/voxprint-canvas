@@ -1,0 +1,27 @@
+[workspace]
+members = [
+    "crates/canvas-core",
+    "crates/canvas-models",
+    "crates/canvas-pipeline",
+    "crates/canvas-minors",
+    "crates/canvas-enlarge",
+    "crates/canvas-io",
+    "crates/canvas-app",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.2.0-draft"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+# [workspace.dependencies] planned from craft-libs
+# craft-ui = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # egui UI shell for canvas-app
+# craft-settings = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # settings storage for canvas-core
+# craft-atomic = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # crash-safe file writes for canvas-io
+# craft-webp = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # WebP container for canvas-io
+# craft-jpeg = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # JPEG encoder fallback for canvas-io
+# craft-metadata = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # XMP/EXIF seed field for canvas-io
+# craft-image-codecs = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # decode uploaded images
+# craft-ai-core = { git = "https://github.com/storytold/craft-libs", rev = "d180bd3177f30b9f7be531c624fd6c90951c7d86" } # model/job contract for canvas-models

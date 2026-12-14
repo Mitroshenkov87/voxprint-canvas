@@ -1,0 +1,11 @@
+[package]
+name = "canvas-pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+canvas-core = { path = "../canvas-core" }
+canvas-models = { path = "../canvas-models" }
+canvas-minors = { path = "../canvas-minors" }

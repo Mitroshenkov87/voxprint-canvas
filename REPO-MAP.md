@@ -13,7 +13,7 @@
 - `crates/canvas-minors/src/lora_preview.rs`: LoRA preview age check before import.
 - `crates/canvas-minors/src/adult_direction.rs`: adult-direction age and youth-wording check.
 - `crates/canvas-minors/src/writer_guidance.rs`: adult-line writer instruction text.
-- `crates/canvas-enlarge`: external `voxprint-enlarge-cli` discovery, arguments and process spawning.
+- `crates/canvas-enlarge`: external `meais-enlarge-cli` discovery, arguments and process spawning.
 - `crates/canvas-io`: WebP-default/JPEG-fallback writer and seed-metadata stubs.
-- `crates/canvas-app/src/main.rs`: `voxprint-canvas` CLI parsing stub and planned craft-ui entry point.
+- `crates/canvas-app/src/main.rs`: `meais-canvas` CLI parsing stub and planned craft-ui entry point.
 - `.github/workflows/rust.yml`: formatting and locked workspace checks.

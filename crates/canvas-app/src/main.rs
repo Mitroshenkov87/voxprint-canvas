@@ -19,7 +19,7 @@ fn parse_args(args: impl IntoIterator<Item = String>) -> Result<Command, String>
 }
 
 fn print_help() {
-    println!("voxprint-canvas 0.2.0-draft");
+    println!("meais-canvas 0.2.0-draft");
     println!("Model pack: {MODEL_PACK_ID}");
     println!("UI: planned on craft-ui");
 }

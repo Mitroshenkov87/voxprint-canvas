@@ -1,4 +1,4 @@
-//! Client for the external voxprint-enlarge-cli program.
+//! Client for the external meais-enlarge-cli program.
 //! Canvas locates the binary, supplies stable arguments and spawns it.
 
 use std::ffi::OsString;
@@ -6,7 +6,7 @@ use std::fmt;
 use std::path::PathBuf;
 use std::process::Child;
 
-pub const BINARY_NAME: &str = "voxprint-enlarge-cli";
+pub const BINARY_NAME: &str = "meais-enlarge-cli";
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Scale {
@@ -37,7 +37,7 @@ pub struct EnlargeClient {
 
 impl EnlargeClient {
     pub fn find() -> Result<Self, EnlargeError> {
-        todo!("locate voxprint-enlarge-cli on PATH")
+        todo!("locate meais-enlarge-cli on PATH")
     }
 
     pub fn build_args(request: &EnlargeRequest) -> Vec<OsString> {
@@ -53,7 +53,7 @@ impl EnlargeClient {
 
     pub fn spawn(&self, request: &EnlargeRequest) -> Result<Child, EnlargeError> {
         let _ = (&self.binary, request);
-        todo!("spawn voxprint-enlarge-cli")
+        todo!("spawn meais-enlarge-cli")
     }
 }
 

@@ -1,4 +1,4 @@
-# VOXPrint AI Canvas
+# MEAIS Canvas
 
 Work in progress, not ready for use.
 
